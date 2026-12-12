@@ -1,0 +1,6 @@
+[
+  {"id": 1, "title": "Овсяная каша", "category": "завтрак", "amount": 2, "completed": true},
+  {"id": 2, "title": "Сырники", "category": "завтрак", "amount": 4, "completed": false},
+  {"id": 3, "title": "Тыквенный суп", "category": "обед", "amount": 4, "completed": true},
+  {"id": 4, "title": "Яблочный пирог", "category": "десерт", "amount": 6, "completed": false}
+]

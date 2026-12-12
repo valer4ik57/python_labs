@@ -1,0 +1,21 @@
+surname = input("Фамилия: ")
+name = input("Имя: ")
+group = input("Группа: ")
+city = input("Город: ")
+age = int(input("Возраст: "))
+subject = input("Любимый предмет: ")
+study_hours = float(input("Часов подготовки в неделю: "))
+
+if 1 <= age <= 120 and study_hours >= 0:
+    print("\nКарточка студента")
+    print(f"Имя: {name} {surname}")
+    print(f"Группа: {group}")
+    print(f"Город: {city}")
+    print(f"Возраст: {age}")
+    print(f"Любимый предмет: {subject}")
+    print(f"Часов подготовки в неделю: {study_hours:.2f}")
+    print(f"Возраст через четыре года: {age + 4}")
+    print(f"Часов подготовки за четыре недели: {study_hours * 4:.2f}")
+    print(f"Часов подготовки в день: {study_hours / 7:.2f}")
+else:
+    print("Возраст должен быть от 1 до 120, а часы — не меньше нуля")

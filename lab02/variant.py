@@ -1,0 +1,5 @@
+total = int(input("Количество файлов: "))
+capacity = int(input("Файлов в одном каталоге: "))
+print(f"Полных каталогов: {total // capacity}")
+print(f"Остаток файлов: {total % capacity}")
+print(f"Всего каталогов: {(total + capacity - 1) // capacity}")
